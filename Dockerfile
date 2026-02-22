@@ -1,0 +1,20 @@
+# Stage 1: Build
+FROM node:20 AS build
+
+WORKDIR /app
+
+# Copy all project files
+COPY . .
+
+# Install dependencies
+RUN npm install
+
+# Build production version
+RUN npm run build
+
+# Stage 2: Serve using nginx
+FROM nginx:alpine
+
+COPY --from=build /app/dist /usr/share/nginx/html
+EXPOSE 80
+CMD ["nginx", "-g", "daemon off;"]

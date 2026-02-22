@@ -1,0 +1,127 @@
+@import "tailwindcss";
+body {
+  background-color: rgb(49, 92, 100);
+  overflow-x: hidden;
+}
+.Chartone {
+ margin-top: -15px;
+ margin-left: -15px;
+}
+.Bar-contaner{
+background-color: #1e293b;
+margin-top: 250px;
+height: 480px;
+border-radius: 12px;
+position: absolute;
+margin-left: 1100px;
+width: 400px;
+}
+.Piehart {
+
+ margin-left: -130px;
+}
+/* ============================= */
+/* Base Styles (Mobile First) */
+/* ============================= */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 1.5rem;
+  background: linear-gradient(to bottom right, #020617, #0f172a, #020617);
+  color: #f1f5f9;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.header h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header select {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  color: white;
+}
+
+/* KPI Section */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Charts Section */
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Cards */
+.card {
+  background: #0f172a;
+  border: 1px solid #334155;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+/* ============================= */
+/* Tablet Styles (≥ 640px) */
+/* ============================= */
+
+@media (min-width: 640px) {
+
+  .header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================= */
+/* Laptop Styles (≥ 1024px) */
+/* ============================= */
+
+@media (min-width: 1024px) {
+
+  .app-container {
+    padding: 2rem 4rem;
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .charts-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+
+}
+
